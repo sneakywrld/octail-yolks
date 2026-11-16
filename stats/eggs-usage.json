@@ -203,6 +203,11 @@
       "path": "source/fistful-of-frags.json",
       "result": "pass"
     },
+    "fivem": {
+      "name": "FiveM",
+      "path": "standalone/fivem.json",
+      "result": "untested"
+    },
     "foundry": {
       "name": "FOUNDRY",
       "path": "steam/foundry.json",
@@ -763,6 +768,11 @@
       "path": "steam/vein.json",
       "result": "pass"
     },
+    "veloren": {
+      "name": "Veloren",
+      "path": "standalone/veloren.json",
+      "result": "untested"
+    },
     "vintage-story": {
       "name": "Vintage Story",
       "path": "standalone/vintage-story.json",
@@ -815,6 +825,7 @@
         "ddnet",
         "et-legacy",
         "factorio",
+        "fivem",
         "mariadb",
         "minecraft-bedrock",
         "minecraft-cuberite",
@@ -838,6 +849,7 @@
         "unvanquished",
         "urban-terror",
         "valkey",
+        "veloren",
         "xonotic"
       ],
       "installer": []
@@ -950,6 +962,7 @@
         "euro-truck-simulator-2",
         "factorio",
         "fistful-of-frags",
+        "fivem",
         "foundry",
         "garrysmod",
         "go-app",
@@ -1036,6 +1049,7 @@
         "valheim",
         "valkey",
         "vein",
+        "veloren",
         "vintage-story",
         "warfork",
         "windrose",

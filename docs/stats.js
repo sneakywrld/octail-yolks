@@ -7,12 +7,12 @@ window.OCTAIL_YOLKS_STATS = {
   "runtime": 32,
   "installers": 7,
   "multi_arch": 30,
-  "eggs_total": 158,
+  "eggs_total": 160,
   "eggs_tested": {
     "pass": 143,
     "fail": 0,
     "blocked": 15,
-    "untested": 0
+    "untested": 2
   },
   "ci": false,
   "families": [
@@ -58,7 +58,7 @@ window.OCTAIL_YOLKS_STATS = {
         "debian",
         "alpine"
       ],
-      "eggs": 37
+      "eggs": 39
     },
     {
       "id": "steamcmd",
@@ -95,7 +95,7 @@ window.OCTAIL_YOLKS_STATS = {
         "installer_java_21",
         "installer_java_25"
       ],
-      "eggs": 158
+      "eggs": 160
     }
   ],
   "rows": [
@@ -639,6 +639,7 @@ window.OCTAIL_YOLKS_STATS = {
         "ddnet",
         "et-legacy",
         "factorio",
+        "fivem",
         "mariadb",
         "minecraft-bedrock",
         "minecraft-cuberite",
@@ -662,13 +663,14 @@ window.OCTAIL_YOLKS_STATS = {
         "unvanquished",
         "urban-terror",
         "valkey",
+        "veloren",
         "xonotic"
       ],
       "tested": {
         "pass": 26,
         "fail": 0,
         "blocked": 3,
-        "untested": 0
+        "untested": 2
       },
       "ci": null
     },
@@ -1045,6 +1047,7 @@ window.OCTAIL_YOLKS_STATS = {
         "euro-truck-simulator-2",
         "factorio",
         "fistful-of-frags",
+        "fivem",
         "foundry",
         "garrysmod",
         "go-app",
@@ -1131,6 +1134,7 @@ window.OCTAIL_YOLKS_STATS = {
         "valheim",
         "valkey",
         "vein",
+        "veloren",
         "vintage-story",
         "warfork",
         "windrose",
@@ -1142,7 +1146,7 @@ window.OCTAIL_YOLKS_STATS = {
         "pass": 118,
         "fail": 0,
         "blocked": 14,
-        "untested": 0
+        "untested": 2
       },
       "ci": null
     },
@@ -1498,6 +1502,11 @@ window.OCTAIL_YOLKS_STATS = {
       "name": "Fistful of Frags",
       "path": "source/fistful-of-frags.json",
       "result": "pass"
+    },
+    "fivem": {
+      "name": "FiveM",
+      "path": "standalone/fivem.json",
+      "result": "untested"
     },
     "foundry": {
       "name": "FOUNDRY",
@@ -2058,6 +2067,11 @@ window.OCTAIL_YOLKS_STATS = {
       "name": "VEIN",
       "path": "steam/vein.json",
       "result": "pass"
+    },
+    "veloren": {
+      "name": "Veloren",
+      "path": "standalone/veloren.json",
+      "result": "untested"
     },
     "vintage-story": {
       "name": "Vintage Story",

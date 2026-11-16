@@ -30,19 +30,19 @@ parkervcp images or scripts, and CI fails a Dockerfile that tries.
 
 ## Stats
 
-![images: 39](https://img.shields.io/badge/images-39-2496ED) ![runtime: 32](https://img.shields.io/badge/runtime-32-blue) ![installers: 7](https://img.shields.io/badge/installers-7-blue) ![multi-arch: 30 of 39](https://img.shields.io/badge/multi--arch-30%20of%2039-informational) ![eggs using them: 158](https://img.shields.io/badge/eggs%20using%20them-158-brightgreen)
+![images: 39](https://img.shields.io/badge/images-39-2496ED) ![runtime: 32](https://img.shields.io/badge/runtime-32-blue) ![installers: 7](https://img.shields.io/badge/installers-7-blue) ![multi-arch: 30 of 39](https://img.shields.io/badge/multi--arch-30%20of%2039-informational) ![eggs using them: 160](https://img.shields.io/badge/eggs%20using%20them-160-brightgreen)
 
-**39 images**: 32 runtime images and 7 installer images, 30 of them built for amd64 and arm64. They run the 158 eggs of [octail-eggs](https://github.com/sneakywrld/octail-eggs), 143 of which passed a real run on one of our nodes.
+**39 images**: 32 runtime images and 7 installer images, 30 of them built for amd64 and arm64. They run the 160 eggs of [octail-eggs](https://github.com/sneakywrld/octail-eggs), 143 of which passed a real run on one of our nodes.
 The same numbers as a page: [docs/index.html](docs/index.html) (GitHub Pages, when switched on for `/docs`).
 
 | Family | Images | Eggs using them |
 | --- | --- | ---: |
 | Java | [`java_8`](#java_8) [`java_11`](#java_11) [`java_17`](#java_17) [`java_21`](#java_21) [`java_25`](#java_25) | 23 |
 | .NET and Mono | [`dotnet_8`](#dotnet_8) [`dotnet_9`](#dotnet_9) [`dotnet_10`](#dotnet_10) [`mono`](#mono) | 4 |
-| Other runtimes | [`nodejs_20`](#nodejs_20) [`nodejs_22`](#nodejs_22) [`nodejs_24`](#nodejs_24) [`nodejs_26`](#nodejs_26) [`python_3.12`](#python_3.12) [`python_3.13`](#python_3.13) [`python_3.14`](#python_3.14) [`python_3.15`](#python_3.15) [`go_1.26`](#go_1.26) [`go_1.27`](#go_1.27) [`bun_1`](#bun_1) [`deno_2`](#deno_2) [`debian`](#debian) [`alpine`](#alpine) | 37 |
+| Other runtimes | [`nodejs_20`](#nodejs_20) [`nodejs_22`](#nodejs_22) [`nodejs_24`](#nodejs_24) [`nodejs_26`](#nodejs_26) [`python_3.12`](#python_3.12) [`python_3.13`](#python_3.13) [`python_3.14`](#python_3.14) [`python_3.15`](#python_3.15) [`go_1.26`](#go_1.26) [`go_1.27`](#go_1.27) [`bun_1`](#bun_1) [`deno_2`](#deno_2) [`debian`](#debian) [`alpine`](#alpine) | 39 |
 | SteamCMD and game images | [`steamcmd_debian`](#steamcmd_debian) [`steamcmd_ubuntu`](#steamcmd_ubuntu) [`steamcmd_dotnet`](#steamcmd_dotnet) [`steamcmd_sniper`](#steamcmd_sniper) [`source`](#source) [`rust`](#rust) | 74 |
 | Wine and Proton | [`proton`](#proton) [`wine`](#wine) [`wine_staging`](#wine_staging) | 21 |
-| Installers | [`installer_debian`](#installer_debian) [`installer_alpine`](#installer_alpine) [`installer_java_8`](#installer_java_8) [`installer_java_11`](#installer_java_11) [`installer_java_17`](#installer_java_17) [`installer_java_21`](#installer_java_21) [`installer_java_25`](#installer_java_25) | 158 |
+| Installers | [`installer_debian`](#installer_debian) [`installer_alpine`](#installer_alpine) [`installer_java_8`](#installer_java_8) [`installer_java_11`](#installer_java_11) [`installer_java_17`](#installer_java_17) [`installer_java_21`](#installer_java_21) [`installer_java_25`](#installer_java_25) | 160 |
 
 | Image | Family | Base | Platforms | Eggs | ✅ Passed |
 | --- | --- | --- | --- | --- | ---: |
@@ -66,7 +66,7 @@ The same numbers as a page: [docs/index.html](docs/index.html) (GitHub Pages, wh
 | [`go_1.27`](#go_1.27) | Other runtimes | Debian 12 (`golang:1.27-bookworm`) | amd64, arm64 | 1: go-app | 1 / 1 |
 | [`bun_1`](#bun_1) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 1: bun-app | 1 / 1 |
 | [`deno_2`](#deno_2) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 1: deno-app | 1 / 1 |
-| [`debian`](#debian) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 29: assaultcube, beammp, ddnet, et-legacy, factorio, mariadb, +23 more | 26 / 29 |
+| [`debian`](#debian) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 31: assaultcube, beammp, ddnet, et-legacy, factorio, fivem, +25 more | 26 / 31 |
 | [`alpine`](#alpine) | Other runtimes | Alpine 3.24 (`alpine:3.24`) | amd64, arm64 | 2: luanti, test-game | 2 / 2 |
 | [`steamcmd_debian`](#steamcmd_debian) | SteamCMD and game images | Debian 12 (`debian:bookworm-slim`) | amd64 | 47: 7-days-to-die, american-truck-simulator, ark-survival-evolved, arma-3, arma-reforger, assetto-corsa, +41 more | 40 / 47 |
 | [`steamcmd_ubuntu`](#steamcmd_ubuntu) | SteamCMD and game images | Ubuntu 24.04 (`ubuntu:24.04`) | amd64 | 3: insurgency-sandstorm, pavlov-vr, stationeers | 2 / 3 |
@@ -78,7 +78,7 @@ The same numbers as a page: [docs/index.html](docs/index.html) (GitHub Pages, wh
 | [`wine`](#wine) | Wine and Proton | Debian 12 (`debian:bookworm-slim`) | amd64 | 14: aska, empyrion, foundry, ground-branch, icarus, myth-of-empires, +8 more | 11 / 14 |
 | [`wine_staging`](#wine_staging) | Wine and Proton | Debian 12 (`debian:bookworm-slim`) | amd64 | 4: empyrion, ground-branch, stormworks, v-rising | 3 / 4 |
 | [`mono`](#mono) | .NET and Mono | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | – | – |
-| [`installer_debian`](#installer_debian) | Installers | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 132: 7-days-to-die, abiotic-factor, american-truck-simulator, ark-survival-ascended, ark-survival-evolved, arma-3, +126 more | 118 / 132 |
+| [`installer_debian`](#installer_debian) | Installers | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 134: 7-days-to-die, abiotic-factor, american-truck-simulator, ark-survival-ascended, ark-survival-evolved, arma-3, +128 more | 118 / 134 |
 | [`installer_alpine`](#installer_alpine) | Installers | Alpine 3.24 (`alpine:3.24`) | amd64, arm64 | 21: hytale, luanti, minecraft-arclight, minecraft-bungeecord, minecraft-cuberite, minecraft-folia, +15 more | 20 / 21 |
 | [`installer_java_8`](#installer_java_8) | Installers | Ubuntu 24.04 (`eclipse-temurin:8-jdk-noble`) | amd64, arm64 | 1: minecraft-forge | 1 / 1 |
 | [`installer_java_11`](#installer_java_11) | Installers | Ubuntu 24.04 (`eclipse-temurin:11-jdk-noble`) | amd64, arm64 | 1: minecraft-fabric | 1 / 1 |
