@@ -849,7 +849,6 @@
         "unvanquished",
         "urban-terror",
         "valkey",
-        "veloren",
         "xonotic"
       ],
       "installer": []
@@ -1155,6 +1154,7 @@
         "hytale",
         "java-jar",
         "lavalink",
+        "minecraft-arclight",
         "minecraft-bungeecord",
         "minecraft-fabric",
         "minecraft-folia",
@@ -1352,7 +1352,8 @@
       "runtime": [
         "insurgency-sandstorm",
         "pavlov-vr",
-        "stationeers"
+        "stationeers",
+        "veloren"
       ],
       "installer": []
     },

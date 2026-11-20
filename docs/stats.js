@@ -58,7 +58,7 @@ window.OCTAIL_YOLKS_STATS = {
         "debian",
         "alpine"
       ],
-      "eggs": 39
+      "eggs": 38
     },
     {
       "id": "steamcmd",
@@ -71,7 +71,7 @@ window.OCTAIL_YOLKS_STATS = {
         "source",
         "rust"
       ],
-      "eggs": 74
+      "eggs": 75
     },
     {
       "id": "wine",
@@ -262,6 +262,7 @@ window.OCTAIL_YOLKS_STATS = {
         "hytale",
         "java-jar",
         "lavalink",
+        "minecraft-arclight",
         "minecraft-bungeecord",
         "minecraft-fabric",
         "minecraft-folia",
@@ -281,7 +282,7 @@ window.OCTAIL_YOLKS_STATS = {
         "minecraft-velocity"
       ],
       "tested": {
-        "pass": 19,
+        "pass": 20,
         "fail": 0,
         "blocked": 1,
         "untested": 0
@@ -428,7 +429,7 @@ window.OCTAIL_YOLKS_STATS = {
       "tag": "nodejs_26",
       "kind": "runtime",
       "family": "runtimes",
-      "description": "Node.js 26 (Debian 12) with git and native-module build tools; LTS from late October 2026",
+      "description": "Node.js 26 (Debian 12) with git and native-module build tools; LTS",
       "platforms": [
         "amd64",
         "arm64"
@@ -663,14 +664,13 @@ window.OCTAIL_YOLKS_STATS = {
         "unvanquished",
         "urban-terror",
         "valkey",
-        "veloren",
         "xonotic"
       ],
       "tested": {
         "pass": 26,
         "fail": 0,
         "blocked": 3,
-        "untested": 2
+        "untested": 1
       },
       "ci": null
     },
@@ -777,13 +777,14 @@ window.OCTAIL_YOLKS_STATS = {
       "eggs": [
         "insurgency-sandstorm",
         "pavlov-vr",
-        "stationeers"
+        "stationeers",
+        "veloren"
       ],
       "tested": {
         "pass": 2,
         "fail": 0,
         "blocked": 1,
-        "untested": 0
+        "untested": 1
       },
       "ci": null
     },

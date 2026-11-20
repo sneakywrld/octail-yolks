@@ -39,8 +39,8 @@ The same numbers as a page: [docs/index.html](docs/index.html) (GitHub Pages, wh
 | --- | --- | ---: |
 | Java | [`java_8`](#java_8) [`java_11`](#java_11) [`java_17`](#java_17) [`java_21`](#java_21) [`java_25`](#java_25) | 23 |
 | .NET and Mono | [`dotnet_8`](#dotnet_8) [`dotnet_9`](#dotnet_9) [`dotnet_10`](#dotnet_10) [`mono`](#mono) | 4 |
-| Other runtimes | [`nodejs_20`](#nodejs_20) [`nodejs_22`](#nodejs_22) [`nodejs_24`](#nodejs_24) [`nodejs_26`](#nodejs_26) [`python_3.12`](#python_3.12) [`python_3.13`](#python_3.13) [`python_3.14`](#python_3.14) [`python_3.15`](#python_3.15) [`go_1.26`](#go_1.26) [`go_1.27`](#go_1.27) [`bun_1`](#bun_1) [`deno_2`](#deno_2) [`debian`](#debian) [`alpine`](#alpine) | 39 |
-| SteamCMD and game images | [`steamcmd_debian`](#steamcmd_debian) [`steamcmd_ubuntu`](#steamcmd_ubuntu) [`steamcmd_dotnet`](#steamcmd_dotnet) [`steamcmd_sniper`](#steamcmd_sniper) [`source`](#source) [`rust`](#rust) | 74 |
+| Other runtimes | [`nodejs_20`](#nodejs_20) [`nodejs_22`](#nodejs_22) [`nodejs_24`](#nodejs_24) [`nodejs_26`](#nodejs_26) [`python_3.12`](#python_3.12) [`python_3.13`](#python_3.13) [`python_3.14`](#python_3.14) [`python_3.15`](#python_3.15) [`go_1.26`](#go_1.26) [`go_1.27`](#go_1.27) [`bun_1`](#bun_1) [`deno_2`](#deno_2) [`debian`](#debian) [`alpine`](#alpine) | 38 |
+| SteamCMD and game images | [`steamcmd_debian`](#steamcmd_debian) [`steamcmd_ubuntu`](#steamcmd_ubuntu) [`steamcmd_dotnet`](#steamcmd_dotnet) [`steamcmd_sniper`](#steamcmd_sniper) [`source`](#source) [`rust`](#rust) | 75 |
 | Wine and Proton | [`proton`](#proton) [`wine`](#wine) [`wine_staging`](#wine_staging) | 21 |
 | Installers | [`installer_debian`](#installer_debian) [`installer_alpine`](#installer_alpine) [`installer_java_8`](#installer_java_8) [`installer_java_11`](#installer_java_11) [`installer_java_17`](#installer_java_17) [`installer_java_21`](#installer_java_21) [`installer_java_25`](#installer_java_25) | 160 |
 
@@ -50,7 +50,7 @@ The same numbers as a page: [docs/index.html](docs/index.html) (GitHub Pages, wh
 | [`java_11`](#java_11) | Java | Ubuntu 24.04 (`eclipse-temurin:11-jdk-noble`) | amd64, arm64 | 12: java-jar, minecraft-arclight, minecraft-fabric, minecraft-forge, minecraft-mohist, minecraft-neoforge, +6 more | 12 / 12 |
 | [`java_17`](#java_17) | Java | Ubuntu 24.04 (`eclipse-temurin:17-jdk-noble`) | amd64, arm64 | 18: java-jar, lavalink, mindustry, minecraft-arclight, minecraft-bungeecord, minecraft-fabric, +12 more | 18 / 18 |
 | [`java_21`](#java_21) | Java | Ubuntu 24.04 (`eclipse-temurin:21-jdk-noble`) | amd64, arm64 | 22: java-jar, lavalink, mindustry, minecraft-arclight, minecraft-bungeecord, minecraft-fabric, +16 more | 22 / 22 |
-| [`java_25`](#java_25) | Java | Ubuntu 24.04 (`eclipse-temurin:25-jdk-noble`) | amd64, arm64 | 20: hytale, java-jar, lavalink, minecraft-bungeecord, minecraft-fabric, minecraft-folia, +14 more | 19 / 20 |
+| [`java_25`](#java_25) | Java | Ubuntu 24.04 (`eclipse-temurin:25-jdk-noble`) | amd64, arm64 | 21: hytale, java-jar, lavalink, minecraft-arclight, minecraft-bungeecord, minecraft-fabric, +15 more | 20 / 21 |
 | [`dotnet_8`](#dotnet_8) | .NET and Mono | Debian 12 (`mcr.microsoft.com/dotnet/runtime:8.0-bookworm-slim`) | amd64, arm64 | 2: terraria-tmodloader, vintage-story | 2 / 2 |
 | [`dotnet_9`](#dotnet_9) | .NET and Mono | Debian 12 (`mcr.microsoft.com/dotnet/runtime:9.0-bookworm-slim`) | amd64, arm64 | 1: terraria-tshock | 1 / 1 |
 | [`dotnet_10`](#dotnet_10) | .NET and Mono | Ubuntu 24.04 (`mcr.microsoft.com/dotnet/runtime:10.0-noble`) | amd64, arm64 | 3: space-station-14, terraria-tshock, vintage-story | 3 / 3 |
@@ -66,10 +66,10 @@ The same numbers as a page: [docs/index.html](docs/index.html) (GitHub Pages, wh
 | [`go_1.27`](#go_1.27) | Other runtimes | Debian 12 (`golang:1.27-bookworm`) | amd64, arm64 | 1: go-app | 1 / 1 |
 | [`bun_1`](#bun_1) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 1: bun-app | 1 / 1 |
 | [`deno_2`](#deno_2) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 1: deno-app | 1 / 1 |
-| [`debian`](#debian) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 31: assaultcube, beammp, ddnet, et-legacy, factorio, fivem, +25 more | 26 / 31 |
+| [`debian`](#debian) | Other runtimes | Debian 12 (`debian:bookworm-slim`) | amd64, arm64 | 30: assaultcube, beammp, ddnet, et-legacy, factorio, fivem, +24 more | 26 / 30 |
 | [`alpine`](#alpine) | Other runtimes | Alpine 3.24 (`alpine:3.24`) | amd64, arm64 | 2: luanti, test-game | 2 / 2 |
 | [`steamcmd_debian`](#steamcmd_debian) | SteamCMD and game images | Debian 12 (`debian:bookworm-slim`) | amd64 | 47: 7-days-to-die, american-truck-simulator, ark-survival-evolved, arma-3, arma-reforger, assetto-corsa, +41 more | 40 / 47 |
-| [`steamcmd_ubuntu`](#steamcmd_ubuntu) | SteamCMD and game images | Ubuntu 24.04 (`ubuntu:24.04`) | amd64 | 3: insurgency-sandstorm, pavlov-vr, stationeers | 2 / 3 |
+| [`steamcmd_ubuntu`](#steamcmd_ubuntu) | SteamCMD and game images | Ubuntu 24.04 (`ubuntu:24.04`) | amd64 | 4: insurgency-sandstorm, pavlov-vr, stationeers, veloren | 2 / 4 |
 | [`steamcmd_dotnet`](#steamcmd_dotnet) | SteamCMD and game images | Debian 12 (`debian:bookworm-slim`) | amd64 | 1: eco | 1 / 1 |
 | [`steamcmd_sniper`](#steamcmd_sniper) | SteamCMD and game images | Steam Runtime 3 (sniper) (`registry.gitlab.steamos.cloud/steamrt/sniper/platform:latest-container-runtime-depot`) | amd64 | 1: counter-strike-2 | 1 / 1 |
 | [`source`](#source) | SteamCMD and game images | Debian 12 (`debian:bookworm-slim`) | amd64 | 21: black-mesa, counter-strike-16, counter-strike-condition-zero, day-of-defeat-source, day-of-defeat, day-of-infamy, +15 more | 21 / 21 |
@@ -115,7 +115,7 @@ images each tag stands in for, and the shipped eggs that use it); the tables bel
 | <a name="nodejs_20"></a>`nodejs_20` | amd64, arm64 | **Deprecated** (end of life April 2026, still built): Node.js 20 (Debian 12), git, native-module build tools | nodejs-app |
 | <a name="nodejs_22"></a>`nodejs_22` | amd64, arm64 | Node.js 22 LTS (Debian 12), git, native-module build tools | nodejs-app |
 | <a name="nodejs_24"></a>`nodejs_24` | amd64, arm64 | Node.js 24 LTS (Debian 12), git, native-module build tools | nodejs-app (default) |
-| <a name="nodejs_26"></a>`nodejs_26` | amd64, arm64 | Node.js 26 (Debian 12; LTS from late October 2026), git, native-module build tools | nodejs-app |
+| <a name="nodejs_26"></a>`nodejs_26` | amd64, arm64 | Node.js 26 (Debian 12; LTS), git, native-module build tools | nodejs-app |
 | <a name="python_3.12"></a>`python_3.12` | amd64, arm64 | Python 3.12 (Debian 12), git, a C compiler for wheels | python-app |
 | <a name="python_3.13"></a>`python_3.13` | amd64, arm64 | Python 3.13 (Debian 12), git, a C compiler for wheels | python-app |
 | <a name="python_3.14"></a>`python_3.14` | amd64, arm64 | Python 3.14 (Debian 12), git, a C compiler for wheels | python-app |

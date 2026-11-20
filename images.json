@@ -216,7 +216,7 @@
       "platforms": ["linux/amd64", "linux/arm64"],
       "kind": "runtime",
       "smoke": "node -v | grep '^v26[.]'",
-      "description": "Node.js 26 (Debian 12) with git and native-module build tools; LTS from late October 2026",
+      "description": "Node.js 26 (Debian 12) with git and native-module build tools; LTS",
       "replaces": [],
       "eggs": ["nodejs-app"]
     },
