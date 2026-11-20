@@ -341,7 +341,6 @@
         "unvanquished",
         "urban-terror",
         "valkey",
-        "veloren",
         "xonotic"
       ]
     },
@@ -425,7 +424,7 @@
       "smoke": "command -v rcon && ldd /usr/lib32/libstdc++.so.6 /usr/lib/x86_64-linux-gnu/libc++.so >/tmp/ldd && cat /tmp/ldd && ! grep -F 'not found' /tmp/ldd",
       "description": "SteamCMD servers on Ubuntu 24.04 (newer glibc, libc++ loadable as libc++.so): Sandstorm, Pavlov, Stationeers",
       "replaces": ["ghcr.io/parkervcp/steamcmd:ubuntu"],
-      "eggs": ["insurgency-sandstorm", "pavlov-vr", "stationeers"]
+      "eggs": ["insurgency-sandstorm", "pavlov-vr", "stationeers", "veloren"]
     },
     {
       "tag": "steamcmd_dotnet",
