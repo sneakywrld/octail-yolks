@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "registry": "ghcr.io/sneakywrld/octail-yolks",
-  "generatedAt": "2026-11-23T14:57:51Z",
-  "source": "https://github.com/sneakywrld/octail-yolks/actions/runs/45195846890",
+  "generatedAt": "2026-11-30T15:40:31Z",
+  "source": "https://github.com/sneakywrld/octail-yolks/actions/runs/46449828407",
   "images": [
     {
       "tag": "java_8",
       "image": "ghcr.io/sneakywrld/octail-yolks:java_8",
       "kind": "runtime",
-      "digest": "sha256:50b117f4d7a9b79de255eb8722b4a214c7db907782b2e4cd388c6a14339bf652",
+      "digest": "sha256:0275fa204271dcb35624b025cb9fbbc152387917ed0cd58476df693f18f93c5b",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 133797669,
-        "linux/arm64": 131801879
+        "linux/amd64": 135933970,
+        "linux/arm64": 133955372
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:54Z",
+      "builtAt": "2026-11-30T15:30:06Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "f598d9a81170b61ee3860277bdfa0b16029428acce87e1cfd01467187667dd90",
+      "fingerprint": "1217f79ce4b83b90b1437652d241bbe9f20c8a1634a8b2a7feb9eb5b7769e3ca",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:17Z",
+      "checkedAt": "2026-11-30T15:33:54Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -31,21 +31,21 @@
       "tag": "java_11",
       "image": "ghcr.io/sneakywrld/octail-yolks:java_11",
       "kind": "runtime",
-      "digest": "sha256:1deeef5b2b1c4294e1a8acc2465de18244bdd85b24d5d2e8bc1fd7e0b9107fae",
+      "digest": "sha256:b40ac99bdc0ff55df8bc18504b90f1e72c4d7eacd718104643624f0288efe660",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 224519499,
-        "linux/arm64": 220145473
+        "linux/amd64": 226656184,
+        "linux/arm64": 222299939
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:54Z",
+      "builtAt": "2026-11-30T15:24:42Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "6bba9894968a538a7386845c129613be2a4d538edd78f8704b1a7250c77e6106",
+      "fingerprint": "54f07f3ac6ec38730eeaaff63ac7bba22ecc0cd293b9f2dbc1c2be66aef5de81",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:33Z",
+      "checkedAt": "2026-11-30T15:30:09Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -54,21 +54,21 @@
       "tag": "java_17",
       "image": "ghcr.io/sneakywrld/octail-yolks:java_17",
       "kind": "runtime",
-      "digest": "sha256:aba69c8c2bfa55a98fcdc83dfe8167bced2b25e8998d0ae945c7fae0f35589e6",
+      "digest": "sha256:1a3d659b2e4dd2c4bb11f3dd6a76f58adcc7c7ebbdd238c124ba3ceaee8ac58f",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 230705099,
-        "linux/arm64": 229670308
+        "linux/amd64": 238781219,
+        "linux/arm64": 238966196
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:53Z",
+      "builtAt": "2026-11-30T15:24:46Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "8a122c9149a65a34e84ae4ec00793c885bc945083ba6905d99551a8ff572ca7d",
+      "fingerprint": "bb824aa89e00756eabcc4e1c80fb442655808fcedcabecc1803ca2461bdc86b9",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:38Z",
+      "checkedAt": "2026-11-30T15:29:10Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -77,21 +77,21 @@
       "tag": "java_21",
       "image": "ghcr.io/sneakywrld/octail-yolks:java_21",
       "kind": "runtime",
-      "digest": "sha256:d75218b2eaf474b3da83427330638208df6e5cd46da51648d3579df2b6290eb5",
+      "digest": "sha256:9ba9ae090b7b737cb4f7e7e6348363ea725699c8417e487f60904b25ac3c4d77",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 243035114,
-        "linux/arm64": 241401923
+        "linux/amd64": 251111281,
+        "linux/arm64": 250697687
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:50Z",
+      "builtAt": "2026-11-30T15:24:46Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "f58c616e545a842f2c658f5757d77c9ab504642f0fd5509c10df924e8a2c1ecb",
+      "fingerprint": "18c9ffef0620b0c89e4a23259ae507d4c725d2d10b449c862888865bc71e06e0",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:28Z",
+      "checkedAt": "2026-11-30T15:29:12Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -100,21 +100,21 @@
       "tag": "java_25",
       "image": "ghcr.io/sneakywrld/octail-yolks:java_25",
       "kind": "runtime",
-      "digest": "sha256:c32d440c47d08f3c6b52dd8b78960240916672a996ea227dc377a9846565abdb",
+      "digest": "sha256:397e18a04fb6ef7beb607e10c438e33ee38414aeeb750bf54769f62ac2434e6b",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 174808386,
-        "linux/arm64": 173883530
+        "linux/amd64": 181217871,
+        "linux/arm64": 181463337
       },
       "base": null,
-      "builtAt": "2026-11-23T14:44:11Z",
+      "builtAt": "2026-11-30T15:24:40Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "d63d09770895ca7e37c7bf2fd114b90c959c72a696729311caaef03e7d8840c4",
+      "fingerprint": "195ff15e4b1e00a69976e854178046206b09314ab06201548fe15720dee6c289",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:48:32Z",
+      "checkedAt": "2026-11-30T15:28:58Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -123,21 +123,21 @@
       "tag": "dotnet_8",
       "image": "ghcr.io/sneakywrld/octail-yolks:dotnet_8",
       "kind": "runtime",
-      "digest": "sha256:6f5d87530633b0b381ca3110ff031f003eb23044a382116475e55683b1dfa1b6",
+      "digest": "sha256:e4ae62acc4a58e5f811cd001e50926bc029a1e641e49b8ee1b2cc0f6053fd5f2",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 122579245,
-        "linux/arm64": 120951064
+        "linux/amd64": 123334202,
+        "linux/arm64": 121743781
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:37Z",
+      "builtAt": "2026-11-30T15:29:38Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "429d0758a5d75d7a820320ea6ee7cf692aeed7aecf48684df486ef26ea917924",
+      "fingerprint": "2978868382b457f85c73279f1650f0c1eb0dc7828c40309fedcc208e46aed6f0",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:45:55Z",
+      "checkedAt": "2026-11-30T15:34:00Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -146,21 +146,21 @@
       "tag": "dotnet_9",
       "image": "ghcr.io/sneakywrld/octail-yolks:dotnet_9",
       "kind": "runtime",
-      "digest": "sha256:41fcba9697491ccabf345b5af362bc9280005247e1c330411d657eb2f302e9cc",
+      "digest": "sha256:2a82a833af78d7f2f370c7f508bbac977f95274436134a0c11a7475e868d6643",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 124924950,
-        "linux/arm64": 122937533
+        "linux/amd64": 125679648,
+        "linux/arm64": 123730976
       },
       "base": null,
-      "builtAt": "2026-11-23T14:42:00Z",
+      "builtAt": "2026-11-30T15:24:42Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "9e88bcb2dc057b088a9396530d39441bf9597406e2f263564a4694e4fa4079d8",
+      "fingerprint": "48ba8de3a14b1f541512c663f27609731985e103dced48018f1f2e7bca6213e6",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:46:38Z",
+      "checkedAt": "2026-11-30T15:29:12Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -169,21 +169,21 @@
       "tag": "dotnet_10",
       "image": "ghcr.io/sneakywrld/octail-yolks:dotnet_10",
       "kind": "runtime",
-      "digest": "sha256:dd13628dee9a60ab69212f6d8a13e83d7d33514d3e42c2c3429c55036ce30a98",
+      "digest": "sha256:2b0a4412ddea34c75b96ffc0882d5332afb637980951ac25aa1cc4e43d961782",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 118597269,
-        "linux/arm64": 115384336
+        "linux/amd64": 118615991,
+        "linux/arm64": 115828015
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:54Z",
+      "builtAt": "2026-11-30T15:30:29Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "f7ec6208bfe53f3566264ac72722e5394fbd9583dbb2e45ab4719964a6d10f56",
+      "fingerprint": "798031005ef3548b555d167d2c63d5aa7cbee96431b2c0336fcd567b8174e066",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:22Z",
+      "checkedAt": "2026-11-30T15:34:38Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -192,21 +192,21 @@
       "tag": "nodejs_20",
       "image": "ghcr.io/sneakywrld/octail-yolks:nodejs_20",
       "kind": "runtime",
-      "digest": "sha256:927d8891c8ce1c7576032fa58ed86988a8dfd958bd0119cad60620012f8991b2",
+      "digest": "sha256:429ae70c8bb1010415dbbd452d14be83ac2754626e850252a669226b80266cbe",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 229086784,
-        "linux/arm64": 222765496
+        "linux/amd64": 229844218,
+        "linux/arm64": 223560750
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:49Z",
+      "builtAt": "2026-11-30T15:29:24Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "3e60515f6809b0b9c1c6135d99d67205d72c8c4353be460ef46a8a31efb9e2a2",
+      "fingerprint": "15395ee389d26ce9e4447fc5df91e510dd3b078054c8b0565aebceab35e64eb2",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:45:56Z",
+      "checkedAt": "2026-11-30T15:37:09Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -215,21 +215,21 @@
       "tag": "nodejs_22",
       "image": "ghcr.io/sneakywrld/octail-yolks:nodejs_22",
       "kind": "runtime",
-      "digest": "sha256:3ed40a08427d4bdbe521fcea15c75bf21de86b6bd098839934e94ff8aea28abb",
+      "digest": "sha256:967c7f834f06ac1077d2aa332dba351f716e0d6842c3e388d550f7edd5047f21",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 224197969,
-        "linux/arm64": 218326350
+        "linux/amd64": 224941471,
+        "linux/arm64": 219119410
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:53Z",
+      "builtAt": "2026-11-30T15:24:40Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "1499798dbeea8c8aff3503eee70f826faabfb37219015d824f51b084120a5e7f",
+      "fingerprint": "357693fb81d5c9a3855105084f511921ebfe6954e31c990ccf719371efc0600d",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:43:31Z",
+      "checkedAt": "2026-11-30T15:30:54Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -238,21 +238,21 @@
       "tag": "nodejs_24",
       "image": "ghcr.io/sneakywrld/octail-yolks:nodejs_24",
       "kind": "runtime",
-      "digest": "sha256:bb26786092fcf847928774b23b3c796ed52ef9dbc8ef43a0840577815bc99772",
+      "digest": "sha256:816d7df5c4e7d1182a40c8446b510b6305af085def2aba033c709dba314734de",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 225342119,
-        "linux/arm64": 219311922
+        "linux/amd64": 226086354,
+        "linux/arm64": 220105003
       },
       "base": null,
-      "builtAt": "2026-11-23T14:44:17Z",
+      "builtAt": "2026-11-30T15:24:42Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "6d1c4eaf727cb7b0f827aa5c9cd250ca1bd32a289d6670906ea443bf633219a9",
+      "fingerprint": "247edcdb2849d61a605f2d3ad8462a1918bac440aaccc32f0e3d6419e420179c",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:51:10Z",
+      "checkedAt": "2026-11-30T15:32:43Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -261,21 +261,21 @@
       "tag": "nodejs_26",
       "image": "ghcr.io/sneakywrld/octail-yolks:nodejs_26",
       "kind": "runtime",
-      "digest": "sha256:3573fef25629b1c38142b8d1a591038e866e955d895274361a5dd3c4d4efd2e2",
+      "digest": "sha256:d098592a69e7b940e479ecb64521b5ba537799344f35fe2452e21022210c5d74",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 228356034,
-        "linux/arm64": 222381520
+        "linux/amd64": 229106418,
+        "linux/arm64": 223180965
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:48Z",
+      "builtAt": "2026-11-30T15:24:46Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "be404ca874da75a993f539aa758b58b4318f6b5300a0bfe680ce2bf639356964",
+      "fingerprint": "81305f4cb7c2d40439dd9f72ec1385233729da81f2ba3b509bf99f5ef24cee82",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:42:49Z",
+      "checkedAt": "2026-11-30T15:31:20Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -284,21 +284,21 @@
       "tag": "python_3.12",
       "image": "ghcr.io/sneakywrld/octail-yolks:python_3.12",
       "kind": "runtime",
-      "digest": "sha256:893ace19c6d54aa7a9c5532ee877976f1d5def76abe0d5400f21168f2d35af18",
+      "digest": "sha256:0e48b7b3f9eefa21fd2339dc8fae4a762449fa2244ae8a5efb41ba7835aa766a",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 151698763,
-        "linux/arm64": 146880876
+        "linux/amd64": 152448069,
+        "linux/arm64": 147669036
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:48Z",
+      "builtAt": "2026-11-30T15:24:41Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "b17234c915a8810e930151306e79bcab76a99958bded4d8500e16ae784123c06",
+      "fingerprint": "087f9f67898566f5dbaed3673b4bfcc6579eab2cec16d3635f27bc3c499a2f8b",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:09Z",
+      "checkedAt": "2026-11-30T15:30:21Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -307,21 +307,21 @@
       "tag": "python_3.13",
       "image": "ghcr.io/sneakywrld/octail-yolks:python_3.13",
       "kind": "runtime",
-      "digest": "sha256:de40da5436d3779f7d71fc723cdf234bfff34cada8c2ae101754c2a86eff31aa",
+      "digest": "sha256:f35b84302eee71e0575a8ed4867b74b4f107756c649f3912ff5391b1a8cbf610",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 151497844,
-        "linux/arm64": 146665359
+        "linux/amd64": 152244618,
+        "linux/arm64": 147458295
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:33Z",
+      "builtAt": "2026-11-30T15:24:41Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "39fc3f0f9bef3970b5c754cff6ca40c1aa874e40cabb22026117d058f8148ad0",
+      "fingerprint": "ffd2708e13ec54323d986808df5b2901ac842a3eed42caa19f86a875078e568c",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:46:58Z",
+      "checkedAt": "2026-11-30T15:30:29Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -330,21 +330,21 @@
       "tag": "python_3.14",
       "image": "ghcr.io/sneakywrld/octail-yolks:python_3.14",
       "kind": "runtime",
-      "digest": "sha256:c0c62c67546b9bf2c75e83fc5b43d04af80546b5346d76e4bd40371fce6ea3ac",
+      "digest": "sha256:0d9ee5373863be7671642d289bd5b611bb56250a53dfaab92c4a9dd2158844ab",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 151980103,
-        "linux/arm64": 147133764
+        "linux/amd64": 152728247,
+        "linux/arm64": 147923212
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:54Z",
+      "builtAt": "2026-11-30T15:31:37Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "f54264f712da0ced690cbac39f9de9ed15e1637dce22b9057a0755b0a7336ae8",
+      "fingerprint": "0cf44cf2cbe1a506a8c0e9251e14e91b71bf502b5188778013d38dfcf161d875",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:37Z",
+      "checkedAt": "2026-11-30T15:36:53Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -353,21 +353,21 @@
       "tag": "python_3.15",
       "image": "ghcr.io/sneakywrld/octail-yolks:python_3.15",
       "kind": "runtime",
-      "digest": "sha256:d55361e5e634aefe775178684f5eb140f32a20de8c0fb77fc6ec1eb20b407302",
+      "digest": "sha256:d0c52bf18cfb3a61742c5f2dc3c8be074b65f889600d1451df51fe06e65617b1",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 152702754,
-        "linux/arm64": 147844790
+        "linux/amd64": 153454815,
+        "linux/arm64": 148640907
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:53Z",
+      "builtAt": "2026-11-30T15:30:47Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "b7bc26830a5a58d44de20b07de074e0008335d3044161dc41982c7260e9070a9",
+      "fingerprint": "f4b2d40d770011db41d9ababd2d380c6a5db585caf53abaaca14426ccc61c046",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:42:07Z",
+      "checkedAt": "2026-11-30T15:35:56Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -376,21 +376,21 @@
       "tag": "go_1.26",
       "image": "ghcr.io/sneakywrld/octail-yolks:go_1.26",
       "kind": "runtime",
-      "digest": "sha256:97eaccbd85caa1d7eef92bfe9f199df40ca5a0be858dec7097aed72d5d59f7d7",
+      "digest": "sha256:04f68ffb2efd472a4c1d03e113ae9f04901f401a5bd6e60abbe682b3d575a2b3",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 313021238,
-        "linux/arm64": 303499028
+        "linux/amd64": 314129429,
+        "linux/arm64": 304641802
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:56Z",
+      "builtAt": "2026-11-30T15:24:44Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "bf51bb223baf3565721d9e0f988e90fa3679351f05de62e5e2f4bdb4abe1cc66",
+      "fingerprint": "6aaf6afcfdd29a0e0384d17cb853e891c7cc35a13de2a82e01695d12deee2b0d",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:47:28Z",
+      "checkedAt": "2026-11-30T15:28:25Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -399,21 +399,21 @@
       "tag": "go_1.27",
       "image": "ghcr.io/sneakywrld/octail-yolks:go_1.27",
       "kind": "runtime",
-      "digest": "sha256:709b22fdde6e3556d40bc7cf874c58020d7572b2752d68c62910d94c6b4bc913",
+      "digest": "sha256:3fc3aa5f1d6d9f9035987a650d06fc69068dd003564c1904b05b92773e9e1c16",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 316825704,
-        "linux/arm64": 306970373
+        "linux/amd64": 317933112,
+        "linux/arm64": 308113063
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:47Z",
+      "builtAt": "2026-11-30T15:30:43Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "36761e3d142e27395c3a7191ec9e341bb878786f63d827195fe4e8350e62cb41",
+      "fingerprint": "1045684a1944bb4948f91bf7cdab9524f71e05016bccf7b924319914601a9cb3",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:22Z",
+      "checkedAt": "2026-11-30T15:35:16Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -422,21 +422,21 @@
       "tag": "bun_1",
       "image": "ghcr.io/sneakywrld/octail-yolks:bun_1",
       "kind": "runtime",
-      "digest": "sha256:f606f3c1a932b1af2a97366e85e0d652a891ef96d5cdb9d907d6437764b38d04",
+      "digest": "sha256:b1d08c9dcb32894b4e8a5da040773215d48da9e0280917d8a7ae80d7b680c27a",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 221524775,
-        "linux/arm64": 216395092
+        "linux/amd64": 222269349,
+        "linux/arm64": 217187266
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:49Z",
+      "builtAt": "2026-11-30T15:28:38Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "6f8d33edd5fea52742ef442e8efa1b0a904a33d2f2ad0f863527af62b734e283",
+      "fingerprint": "7398ee127997f75161b646cb1778e5efff0998c507190d1cb4bf1bb4491b20de",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:44:05Z",
+      "checkedAt": "2026-11-30T15:34:24Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -445,21 +445,21 @@
       "tag": "deno_2",
       "image": "ghcr.io/sneakywrld/octail-yolks:deno_2",
       "kind": "runtime",
-      "digest": "sha256:6f72a7b4c131cf53cd8a7ec7a805b4e303898258cf7e80d8cb1dfc64690cde87",
+      "digest": "sha256:0eb72f18275e5ae0c40ddd556ff3fff1a72bcfc6825ce073e406ba6a5b9551a8",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 116403504,
-        "linux/arm64": 115119949
+        "linux/amd64": 117154898,
+        "linux/arm64": 115931185
       },
       "base": null,
-      "builtAt": "2026-11-23T14:42:56Z",
+      "builtAt": "2026-11-30T15:24:43Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "d4b10fbb3b62efc429cf8719968f36e6cc41d260969b771fc1c965bafbe074aa",
+      "fingerprint": "314a8956c2a6479a815adea28d4b28d1f211a67f87e7e3dc1dd162b3c7d8adb8",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:47:40Z",
+      "checkedAt": "2026-11-30T15:29:41Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -468,21 +468,21 @@
       "tag": "debian",
       "image": "ghcr.io/sneakywrld/octail-yolks:debian",
       "kind": "runtime",
-      "digest": "sha256:fe0027328087c3ee800d3c2568235964445c6da43b27f18d0a76ccf54a1b8f5d",
+      "digest": "sha256:5d3ced502a4e5fbb5d8a53cc26186de7a73e7abf63c7923a7e19fd1f8301024c",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 264868500,
-        "linux/arm64": 248671303
+        "linux/amd64": 265619475,
+        "linux/arm64": 249463841
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:48Z",
+      "builtAt": "2026-11-30T15:24:46Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "19ba43bb1831ede4e178130f8c0d6445101d03f6ec8fa084ac40b75324c6b3a1",
+      "fingerprint": "e236ef0c3225ad83d8608a7fda4ddeaf1e96026534a3ba19a29909a40e8e94d5",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:44:19Z",
+      "checkedAt": "2026-11-30T15:32:17Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -491,21 +491,21 @@
       "tag": "alpine",
       "image": "ghcr.io/sneakywrld/octail-yolks:alpine",
       "kind": "runtime",
-      "digest": "sha256:ddbd3510d5c4b19b06f0a2ab5d08e48f11fe8911c4f84aa51d1ef4f7aee742dd",
+      "digest": "sha256:e0bc0510c444ca9856076ace611a3b6f9903a38e8a9d62b76fce2d1f271e1d8c",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 16790349,
-        "linux/arm64": 17537377
+        "linux/amd64": 16958333,
+        "linux/arm64": 17713709
       },
       "base": null,
-      "builtAt": "2026-11-23T14:42:01Z",
+      "builtAt": "2026-11-30T15:24:41Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "e010ae208b44f22840df391ceac02851f732efcb8651daa367773cd5003a0c4d",
+      "fingerprint": "ce3e378731bc8aca98f4458a122a40674ef6ce548da09b6fe08547ab42ec027b",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:43:58Z",
+      "checkedAt": "2026-11-30T15:26:53Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -514,19 +514,19 @@
       "tag": "steamcmd_debian",
       "image": "ghcr.io/sneakywrld/octail-yolks:steamcmd_debian",
       "kind": "runtime",
-      "digest": "sha256:516c03463dec886c8af7ed040625cbc4798c3e264d83d672370ee3ec9917cfb9",
+      "digest": "sha256:e30ad48a306128e88b50fa790da727a02efe3b69817ae4e7fbb8fc2194a78aab",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 158161624
+        "linux/amd64": 158906458
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:49Z",
+      "builtAt": "2026-11-30T15:24:44Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "902919aa10f5df11d6434edb1693a1c38387c0a11e85ad632004dddd4a58189a",
+      "fingerprint": "56c093f975fb64d35283c63cb7ae83b2d9e1f3626e10485edfdb4d074e0a84c8",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:44:51Z",
+      "checkedAt": "2026-11-30T15:27:07Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -535,19 +535,19 @@
       "tag": "steamcmd_ubuntu",
       "image": "ghcr.io/sneakywrld/octail-yolks:steamcmd_ubuntu",
       "kind": "runtime",
-      "digest": "sha256:6b12de69c2a93e351c173bac6756589e5657faa64e06eaebc81b0f2ff4cbae87",
+      "digest": "sha256:7d7887adb9c9ca7068b2d26dd41debb0d16eac2f129d350d9c8359c92be329b2",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 241786814
+        "linux/amd64": 241778546
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:30Z",
+      "builtAt": "2026-11-30T15:24:45Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "466b0de1a091da6f9d75c30f0b600ee3614b2d0389581d1fd84938bf18127313",
+      "fingerprint": "d40caf238b6233740caf069d0d6356d60f8260ebfff6e7521b817258ad396c91",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:43:57Z",
+      "checkedAt": "2026-11-30T15:27:55Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -556,19 +556,19 @@
       "tag": "steamcmd_dotnet",
       "image": "ghcr.io/sneakywrld/octail-yolks:steamcmd_dotnet",
       "kind": "runtime",
-      "digest": "sha256:32c7f7ecac78950eec2fca1f68e57f5ed9c84ea645760137eb25791583cfb8e2",
+      "digest": "sha256:1c073c02680b66cece749c3abc5d2ef915e53d5632c1379f82f3235fc2a473da",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 201466959
+        "linux/amd64": 202219941
       },
       "base": null,
-      "builtAt": "2026-11-23T14:42:28Z",
+      "builtAt": "2026-11-30T15:28:21Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "ab3a4bbd648de3946eda8f35e897aa3914505386a6d302269280bbde8868e082",
+      "fingerprint": "654c290714c8ee6ba4facb4f44b34dab71a7233cfe0d94b1e03b0e7b813c89f9",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:46:16Z",
+      "checkedAt": "2026-11-30T15:31:17Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -577,7 +577,7 @@
       "tag": "steamcmd_sniper",
       "image": "ghcr.io/sneakywrld/octail-yolks:steamcmd_sniper",
       "kind": "runtime",
-      "digest": "sha256:73ab0983aad1f69fbb8ff8204d45d538eb3dc02b925e0306cab68307867f425d",
+      "digest": "sha256:71f71096ae7433a61d4b8cced6881e4c9de82a85a4c15dbd4ecc85560a9068ad",
       "platforms": [
         "linux/amd64"
       ],
@@ -585,11 +585,11 @@
         "linux/amd64": 425774886
       },
       "base": null,
-      "builtAt": "2026-11-23T14:43:08Z",
+      "builtAt": "2026-11-30T15:24:43Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "4a48cf690840f22ebc43d9a94fa78d488975f69d0e66810fbcb748bf818e8269",
+      "fingerprint": "bbd5891034f4da1ff4fe7c1029410123e38db17d778747b4239a41a012d12852",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:46:28Z",
+      "checkedAt": "2026-11-30T15:27:45Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -598,19 +598,19 @@
       "tag": "source",
       "image": "ghcr.io/sneakywrld/octail-yolks:source",
       "kind": "runtime",
-      "digest": "sha256:e80f4a82f8a2b9e93931f90da0a5c97b729da1bcbb019e4fe24fe851b1310f19",
+      "digest": "sha256:7b5c6cb48659e80f08f4663927046c4cd2f10c258ed15fce15663ed403ae0ab1",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 168363169
+        "linux/amd64": 169110491
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:52Z",
+      "builtAt": "2026-11-30T15:27:49Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "7d87c7b4f7c94ae7c968769a3b21cd05ca3285b41ed134af40232e7bcb7cfd8e",
+      "fingerprint": "a04925365a9f6eb34e8781c8f712ac1e30b0929f2df1cc48a5097a567c120495",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:44:34Z",
+      "checkedAt": "2026-11-30T15:30:26Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -619,19 +619,19 @@
       "tag": "rust",
       "image": "ghcr.io/sneakywrld/octail-yolks:rust",
       "kind": "runtime",
-      "digest": "sha256:a2be5470113b3b797297c349a1541057e70ef9b7177df1cb63571f6cfccb1313",
+      "digest": "sha256:e8a3891836c0942e16985cc5acab40bf2267cbaa2adf47c8a66f5d3992b2433f",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 158043277
+        "linux/amd64": 158796983
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:46Z",
+      "builtAt": "2026-11-30T15:24:40Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "abf6f1d81fa05c80b680c4de4c0e097b36001463698f07406294803391dd5cea",
+      "fingerprint": "398d530e65944994813f7560853c9a495d52c3b1a48b7bb007cb7a558834e129",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:43:59Z",
+      "checkedAt": "2026-11-30T15:27:27Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -640,19 +640,19 @@
       "tag": "proton",
       "image": "ghcr.io/sneakywrld/octail-yolks:proton",
       "kind": "runtime",
-      "digest": "sha256:acb8551f72df2746c62b99197f83cd4e4466db1e0625ca58f70e62be8ec3c3ad",
+      "digest": "sha256:4a5b51ff44ab2641d4425c0674e16024d80f19c468e47f87aae2e366e97b7551",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 720066739
+        "linux/amd64": 720823885
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:48Z",
+      "builtAt": "2026-11-30T15:31:16Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "6229dd061716481e173b34fe202aa125f22ac7abb5f92edee9a5a29e49cde746",
+      "fingerprint": "5eb9269d762cb74233baf879c2fe2fdefefd5c1829af38843d1d847a8bcb95f8",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:42:26Z",
+      "checkedAt": "2026-11-30T15:36:44Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -661,19 +661,19 @@
       "tag": "wine",
       "image": "ghcr.io/sneakywrld/octail-yolks:wine",
       "kind": "runtime",
-      "digest": "sha256:27489b7ec2ff19ec28c927f3132a34f30b1e27a087e63e3385fa8dce4a8133fd",
+      "digest": "sha256:e2cadadad3aa8115e2cf0f9fdb58e2dd95a877c32e45fca6ffd3598729fc0a8a",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 1023600123
+        "linux/amd64": 1024341101
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:53Z",
+      "builtAt": "2026-11-30T15:29:35Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "9141c945e543b80a75564b050b683bb3d6e4e5f952b9f9b8e3ea390e47957661",
+      "fingerprint": "c9e33f845cd86c8e444f9531a66215c73fe336d7d3c4f3fbd4f4ab0b242dc611",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:50:09Z",
+      "checkedAt": "2026-11-30T15:35:39Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -682,19 +682,19 @@
       "tag": "wine_staging",
       "image": "ghcr.io/sneakywrld/octail-yolks:wine_staging",
       "kind": "runtime",
-      "digest": "sha256:5b5247c4668a648b0debc8535c8a31580a1ca3117c9db4b0cdc9cb21e6d4e0c2",
+      "digest": "sha256:216f5b1f2e964f77bd8688e8702ae5700cac3a163b37a2ae3aacf1d8cdefdc2a",
       "platforms": [
         "linux/amd64"
       ],
       "compressedSize": {
-        "linux/amd64": 1102453849
+        "linux/amd64": 1103205615
       },
       "base": null,
-      "builtAt": "2026-11-23T14:44:20Z",
+      "builtAt": "2026-11-30T15:24:45Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "840be20f0d2bb6a3145caa8e97411f66c1f893b79b3b523a9b20f0695634f7fd",
+      "fingerprint": "a1b5e998a9d2d33d83d8f6b5640d88a60ba7412eef94422778ccd19628191432",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:54:31Z",
+      "checkedAt": "2026-11-30T15:30:52Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -703,21 +703,21 @@
       "tag": "mono",
       "image": "ghcr.io/sneakywrld/octail-yolks:mono",
       "kind": "runtime",
-      "digest": "sha256:d4fa68ea85c2c6372f2052b1afdb8be181103dc827a9afd718329ad263d06c9e",
+      "digest": "sha256:1284d11f6eea40ef1080a71e823507e1be5ad02d573e0eba73b5b20f8af4d8e4",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 193160050,
-        "linux/arm64": 183847211
+        "linux/amd64": 193914472,
+        "linux/arm64": 184623773
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:56Z",
+      "builtAt": "2026-11-30T15:27:17Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "299c0372df746d5f9b78db2a54e01927b46c172a88a5780fa0cc5c352bb6b46e",
+      "fingerprint": "79c3ec9f06a823cc6849933593e505124fc86d990317c3b31423412d6c4834b6",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:45:00Z",
+      "checkedAt": "2026-11-30T15:34:32Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -726,21 +726,21 @@
       "tag": "installer_debian",
       "image": "ghcr.io/sneakywrld/octail-yolks:installer_debian",
       "kind": "installer",
-      "digest": "sha256:a5bac5b4a9a1dad2394fa34be941f038ea0b9af1ffddd8efb8fe4528ebac1349",
+      "digest": "sha256:3543e9093b263a5824f50726710e26ed15981c8e7a8c27a66069d76e99614cc9",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 105133380,
-        "linux/arm64": 99180334
+        "linux/amd64": 105888736,
+        "linux/arm64": 99996870
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:52Z",
+      "builtAt": "2026-11-30T15:31:06Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "7b22d00c8a7b4ca4970714c8c7babb276f32dafb7fd5b30ea1dd5d41a6ff713b",
+      "fingerprint": "bcf037f0c0f1950cefdb1f80db2dc285abccdcabbb9a23de171245187b2a172f",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:30Z",
+      "checkedAt": "2026-11-30T15:37:08Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -749,21 +749,21 @@
       "tag": "installer_alpine",
       "image": "ghcr.io/sneakywrld/octail-yolks:installer_alpine",
       "kind": "installer",
-      "digest": "sha256:b462fa4c9aac89df76744e4009c4334a2b8db6518e5b731f044003f67461e8a7",
+      "digest": "sha256:53d67ec9e38a3de414814c5b6e058aa37fd987778e7c2f9b2a13ffdfa96c67a7",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 23664298,
-        "linux/arm64": 24580403
+        "linux/amd64": 23836496,
+        "linux/arm64": 24755457
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:50Z",
+      "builtAt": "2026-11-30T15:30:53Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "d185725d2eb9e83e539244eb58e950be5ed70e79d5dd133958e58996cadac721",
+      "fingerprint": "19737fa21fa53e10c08a748a95e8e787450cb99cc83755b9ce0f529420664866",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:39:07Z",
+      "checkedAt": "2026-11-30T15:32:51Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -772,21 +772,21 @@
       "tag": "installer_java_8",
       "image": "ghcr.io/sneakywrld/octail-yolks:installer_java_8",
       "kind": "installer",
-      "digest": "sha256:9b99edb167179368134eff13966e4a3240483976a1d208be7e0ce39eb8ab12dc",
+      "digest": "sha256:c642c8d73e2d7fd07c67c7e86c2a467004111f5c9b7ab6a0b199b161fd068079",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 141615214,
-        "linux/arm64": 139429004
+        "linux/amd64": 143742177,
+        "linux/arm64": 141579150
       },
       "base": null,
-      "builtAt": "2026-11-23T14:43:59Z",
+      "builtAt": "2026-11-30T15:29:21Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "9f20792adb5343464fbf8aae62c7e3d953a688ca71f2688ad57c82e752079dff",
+      "fingerprint": "b46c81079ab8931dd766edec7c29f5345cd2eb31a5a1ee1545782cb8d15a690c",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:47:55Z",
+      "checkedAt": "2026-11-30T15:33:29Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -795,21 +795,21 @@
       "tag": "installer_java_11",
       "image": "ghcr.io/sneakywrld/octail-yolks:installer_java_11",
       "kind": "installer",
-      "digest": "sha256:848b985f16ddd1fabe411c4c085ff372474748d304563cc18bee1950272f00ad",
+      "digest": "sha256:2b9b68df280e3e2ddca7cef549655bda1f4c42715877954a4a1497de3ad189e9",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 232336718,
-        "linux/arm64": 227772206
+        "linux/amd64": 234463989,
+        "linux/arm64": 229923663
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:48Z",
+      "builtAt": "2026-11-30T15:29:35Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "2287c1173304f15fe4c93779e160b44b27471a29db1ad15cbba048d2fdeaedc1",
+      "fingerprint": "2de849a7810a54026069f7e0fd4fb2d909d84f005ef39885f22cf0e6fa66f177",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:14Z",
+      "checkedAt": "2026-11-30T15:34:36Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -818,21 +818,21 @@
       "tag": "installer_java_17",
       "image": "ghcr.io/sneakywrld/octail-yolks:installer_java_17",
       "kind": "installer",
-      "digest": "sha256:6f7ce390fa99e6fd4bf43713856937a8582fda439de3ff95bcc48c7b1fd4674a",
+      "digest": "sha256:015d9d2408b4e6b2a896b03f41f7fb5dc87e6b6307c0d98b58c12ba6cf70cf21",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 238520557,
-        "linux/arm64": 237296985
+        "linux/amd64": 246603257,
+        "linux/arm64": 246579568
       },
       "base": null,
-      "builtAt": "2026-11-23T14:41:55Z",
+      "builtAt": "2026-11-30T15:24:40Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "f00cfac58503b9b968162d3056ea2d5db70b126dda615814df8680da27173a9e",
+      "fingerprint": "00e96aa491460fca8fee9aeda4a0364d7715fc8af47566cbc46c2ba434c2e3d3",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:45:39Z",
+      "checkedAt": "2026-11-30T15:29:06Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -841,21 +841,21 @@
       "tag": "installer_java_21",
       "image": "ghcr.io/sneakywrld/octail-yolks:installer_java_21",
       "kind": "installer",
-      "digest": "sha256:11786da1911b1370fe7d0a46491023ea0dcacbbaa67225fed9d3a9e9a4cb99d3",
+      "digest": "sha256:04446e6a90dccc401cc63d0e672064a9ccd65b6a19e8e17c9c2d4d770d19823f",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 250850603,
-        "linux/arm64": 249028522
+        "linux/amd64": 258933020,
+        "linux/arm64": 258311178
       },
       "base": null,
-      "builtAt": "2026-11-23T14:36:55Z",
+      "builtAt": "2026-11-30T15:28:10Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "29934474dd7c142d4dd167facdd2cf5e40137a5b2d7ef95c84f9237e8a2d9065",
+      "fingerprint": "ebd92a07740825ca705ed5f1e56f5159d8fa92927c7423633107c1c77f8fb5dd",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:41:30Z",
+      "checkedAt": "2026-11-30T15:33:03Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
@@ -864,21 +864,21 @@
       "tag": "installer_java_25",
       "image": "ghcr.io/sneakywrld/octail-yolks:installer_java_25",
       "kind": "installer",
-      "digest": "sha256:8d4bcd98a89c5a8d01fe505ce29d5fe9d1e7edbf70508ced0787882637922100",
+      "digest": "sha256:dd49b84340314fd01d772c3eb7ac02ac74838bdf55d1d6fd0ff3859786e494e5",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "compressedSize": {
-        "linux/amd64": 182930645,
-        "linux/arm64": 181816760
+        "linux/amd64": 189345501,
+        "linux/arm64": 189404253
       },
       "base": null,
-      "builtAt": "2026-11-23T14:39:24Z",
+      "builtAt": "2026-11-30T15:27:21Z",
       "revision": "da639972fd60f5a1ece7f26c0153f3c1350fc8a8",
-      "fingerprint": "ec398a859b7384a05751a90620e086ff01d5ff92fddf36a679ff060a509476d4",
+      "fingerprint": "c1ad0978865c46aeb99ee114085e12dcdc3bf24e1cff129b9491abe84167677f",
       "pushed": true,
-      "checkedAt": "2026-11-23T14:44:24Z",
+      "checkedAt": "2026-11-30T15:31:24Z",
       "vulnerabilities": null,
       "fixable": null,
       "scan": null
