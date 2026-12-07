@@ -642,6 +642,20 @@ expect_contains 'winetricks is fetched by commit' "$(cat "${work}/dl/calls")" '/
 expect_contains 'a winetricks file with another sha256 is refused' "${out}" 'checksum mismatch'
 if [ ! -e "${work}/out/winetricks" ]; then ok 'the refused winetricks is not installed'; else not_ok 'the refused winetricks is not installed'; fi
 
+# WineHQ's apt key is pinned; the apt source naming it is written here, not downloaded.
+fresh_dl
+serve https://dl.winehq.org/wine-builds/winehq.key 'another key'
+out=$(wine_sh install_winehq_repo bookworm "${work}/out/winehq.key" "${work}/out/winehq.sources")
+expect_contains 'a WineHQ key with another sha256 is refused' "${out}" 'checksum mismatch for https://dl.winehq.org/wine-builds/winehq.key'
+if [ ! -e "${work}/out/winehq.key" ] && [ ! -e "${work}/out/winehq.sources" ]; then ok 'a refused key adds no repository'; else not_ok 'a refused key adds no repository' "$(ls "${work}/out")"; fi
+fake_key() {
+	WINEHQ_KEY_SHA256=$(sha_of 'another key')
+	install_winehq_repo "$@"
+}
+out=$(wine_sh fake_key bookworm "${work}/out/winehq.key" "${work}/out/winehq.sources")
+expect_contains 'the pinned WineHQ key is installed' "${out}" 'rc=0'
+expect_contains 'the apt source names the suite and that key' "$(cat "${work}/out/winehq.sources" 2>/dev/null)" $'Suites: bookworm\nComponents: main\nArchitectures: amd64 i386\nSigned-By: '"${work}/out/winehq.key"
+
 # --- supply chain: workflows, scripts/scan.sh, scripts/sign.sh (test/supply-chain.sh) ---------------------
 # shellcheck source=test/supply-chain.sh
 . "${here}/supply-chain.sh"

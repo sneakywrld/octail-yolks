@@ -203,6 +203,13 @@ GitHub code scanning had 1,929 open Trivy alerts. What they were and what change
 - **Fixed upstream, not yet in the tool that bundles it**: pip 26.2.2 vendors urllib3 2.7.0, msgpack 1.1.2 and
   setuptools 70.3.0, and every npm bundles undici 6.29.0; those five IDs are in `.trivyignore` until 2027-01-31.
 
+### 2026-12-07: newer npm and pip
+
+New advisories for npm's bundled undici 6.29.0 and pip's vendored msgpack 1.1.2 were open in code scanning. npm 11.21.3
+(undici 6.29.1) and pip 26.3 (urllib3 2.8.0, msgpack 1.2.4) have the fixes: the Node images install npm 11.21.3
+(`NPM_VERSION`), the Python images now install pip 26.3 over the base's (`PIP_VERSION`). Four of the five exceptions in
+`.trivyignore` are gone; setuptools 70.3.0, still vendored by pip 26.3, stays.
+
 ### 2026-10-24: every image in use on vm1, what the runs taught
 
 No image changed. The eggs that hadn't passed ran on vm1 one at a time (see the eggs repository's eggs.md), on
