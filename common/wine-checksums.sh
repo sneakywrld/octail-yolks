@@ -10,6 +10,20 @@
 # A new Wine release that asks for a Mono or Gecko version not listed here stops the build with the value from
 # addons.c to check and add. A new winetricks release tag needs its commit and the sha256 of src/winetricks.
 
+# WineHQ's apt signing key (https://dl.winehq.org/wine-builds/winehq.key), the key apt checks the Wine packages
+# against: fingerprint D43F640145369C51D786DDEA76F1A20FF987672F, "WineHQ packages <wine-devel@winehq.org>", checked
+# 2026-12-07. A republished key file (a new key, or the same one re-exported) stops the build: compare the
+# fingerprint (gpg --show-keys winehq.key) before changing the sum.
+WINEHQ_KEY_SHA256=d965d646defe94b3dfba6d5b4406900ac6c81065428bf9d9303ad7a72ee8d1b8
+
+# install_winehq_repo <codename> <key file> <sources file>: the checked key, and the apt source naming it (written
+# here, so a download can't add a repository or point apt at another key).
+install_winehq_repo() {
+	fetch_verified https://dl.winehq.org/wine-builds/winehq.key "$2" "${WINEHQ_KEY_SHA256}" || return 1
+	printf '%s\n' 'Types: deb' 'URIs: https://dl.winehq.org/wine-builds/debian' "Suites: $1" 'Components: main' \
+		'Architectures: amd64 i386' "Signed-By: $2" >"$3"
+}
+
 # winetricks release tag → "<commit> <sha256 of src/winetricks>"
 winetricks_pin() {
 	case "$1" in

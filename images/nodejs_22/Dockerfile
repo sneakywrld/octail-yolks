@@ -17,7 +17,7 @@ RUN --mount=type=bind,source=common,target=/tmp/octail \
 # npm's own dependencies (tar, minimatch, undici, ...) get their fixes with npm releases, not with Node's: the image
 # carries a pinned npm newer than the one Node bundles (11.x supports Node 20.17+, 22 and 24). Raise it when Trivy
 # reports one of npm's bundled packages and a newer npm has the fix.
-ARG NPM_VERSION=11.21.1
+ARG NPM_VERSION=11.21.3
 RUN npm install -g --no-fund --no-audit "npm@${NPM_VERSION}" \
  && npm cache clean --force \
  && test "$(npm --version)" = "${NPM_VERSION}"

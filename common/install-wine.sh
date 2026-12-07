@@ -2,7 +2,7 @@
 # Build-time: Wine from WineHQ's own Debian repository, winetricks, and the Wine Mono / Gecko installers the
 # installed Wine version asks for (put in /usr/share/wine, where Wine finds them without downloading).
 #   install-wine.sh <stable|staging|devel> <winetricks release tag>
-# Every download after the WineHQ packages (which apt verifies) is checked against wine-checksums.sh.
+# Every download is checked: the packages by apt against WineHQ's key, the key and the rest against wine-checksums.sh.
 # Needs setup-apt.sh --i386 first (curl, ca-certificates, the i386 architecture).
 set -euo pipefail
 
@@ -14,9 +14,8 @@ export DEBIAN_FRONTEND=noninteractive
 
 . /etc/os-release
 install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://dl.winehq.org/wine-builds/winehq.key -o /etc/apt/keyrings/winehq-archive.key
-curl -fsSL "https://dl.winehq.org/wine-builds/debian/dists/${VERSION_CODENAME}/winehq-${VERSION_CODENAME}.sources" \
-	-o "/etc/apt/sources.list.d/winehq-${VERSION_CODENAME}.sources"
+install_winehq_repo "${VERSION_CODENAME}" /etc/apt/keyrings/winehq-archive.key \
+	"/etc/apt/sources.list.d/winehq-${VERSION_CODENAME}.sources"
 apt-get update
 # WineHQ's packages without their Recommends, plus the recommended libraries a Windows server can need, for both
 # the 64-bit and the 32-bit half (WineHQ's Debian packages are multilib: wine-*-amd64 + wine-*-i386). With
