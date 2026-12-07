@@ -555,7 +555,7 @@
       "platforms": ["linux/amd64", "linux/arm64"],
       "kind": "runtime",
       "smoke": "mono --version | head -n 1",
-      "description": "Mono (Debian's mono-complete) for .NET Framework servers",
+      "description": "Mono (Debian's mono-complete) for .NET Framework servers; for imported and own eggs, no shipped egg uses it",
       "replaces": [],
       "eggs": []
     },
@@ -769,7 +769,7 @@
       "platforms": ["linux/amd64", "linux/arm64"],
       "kind": "installer",
       "smoke": "curl --version && jq --version && java -version 2>&1 | grep -E 'version \"17[.\"]'",
-      "description": "Install scripts that run Java 17 (NeoForge 1.20.1, Spigot BuildTools for 1.17-1.20.4)",
+      "description": "Install scripts that run Java 17 (NeoForge 1.20.1, Spigot BuildTools for 1.17-1.20.4); for own eggs, no shipped egg uses it",
       "replaces": [],
       "eggs": []
     },

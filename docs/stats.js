@@ -9,10 +9,10 @@ window.OCTAIL_YOLKS_STATS = {
   "multi_arch": 30,
   "eggs_total": 160,
   "eggs_tested": {
-    "pass": 143,
+    "pass": 145,
     "fail": 0,
     "blocked": 15,
-    "untested": 2
+    "untested": 0
   },
   "ci": false,
   "families": [
@@ -667,10 +667,10 @@ window.OCTAIL_YOLKS_STATS = {
         "xonotic"
       ],
       "tested": {
-        "pass": 26,
+        "pass": 27,
         "fail": 0,
         "blocked": 3,
-        "untested": 1
+        "untested": 0
       },
       "ci": null
     },
@@ -781,10 +781,10 @@ window.OCTAIL_YOLKS_STATS = {
         "veloren"
       ],
       "tested": {
-        "pass": 2,
+        "pass": 3,
         "fail": 0,
         "blocked": 1,
-        "untested": 1
+        "untested": 0
       },
       "ci": null
     },
@@ -980,7 +980,7 @@ window.OCTAIL_YOLKS_STATS = {
       "tag": "mono",
       "kind": "runtime",
       "family": "dotnet",
-      "description": "Mono (Debian's mono-complete) for .NET Framework servers",
+      "description": "Mono (Debian's mono-complete) for .NET Framework servers; for imported and own eggs, no shipped egg uses it",
       "platforms": [
         "amd64",
         "arm64"
@@ -1144,10 +1144,10 @@ window.OCTAIL_YOLKS_STATS = {
         "zombie-panic-source"
       ],
       "tested": {
-        "pass": 118,
+        "pass": 120,
         "fail": 0,
         "blocked": 14,
-        "untested": 2
+        "untested": 0
       },
       "ci": null
     },
@@ -1241,7 +1241,7 @@ window.OCTAIL_YOLKS_STATS = {
       "tag": "installer_java_17",
       "kind": "installer",
       "family": "installers",
-      "description": "Install scripts that run Java 17 (NeoForge 1.20.1, Spigot BuildTools for 1.17-1.20.4)",
+      "description": "Install scripts that run Java 17 (NeoForge 1.20.1, Spigot BuildTools for 1.17-1.20.4); for own eggs, no shipped egg uses it",
       "platforms": [
         "amd64",
         "arm64"
@@ -1507,7 +1507,7 @@ window.OCTAIL_YOLKS_STATS = {
     "fivem": {
       "name": "FiveM",
       "path": "standalone/fivem.json",
-      "result": "untested"
+      "result": "pass"
     },
     "foundry": {
       "name": "FOUNDRY",
@@ -2072,7 +2072,7 @@ window.OCTAIL_YOLKS_STATS = {
     "veloren": {
       "name": "Veloren",
       "path": "standalone/veloren.json",
-      "result": "untested"
+      "result": "pass"
     },
     "vintage-story": {
       "name": "Vintage Story",

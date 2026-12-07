@@ -206,7 +206,7 @@
     "fivem": {
       "name": "FiveM",
       "path": "standalone/fivem.json",
-      "result": "untested"
+      "result": "pass"
     },
     "foundry": {
       "name": "FOUNDRY",
@@ -771,7 +771,7 @@
     "veloren": {
       "name": "Veloren",
       "path": "standalone/veloren.json",
-      "result": "untested"
+      "result": "pass"
     },
     "vintage-story": {
       "name": "Vintage Story",
