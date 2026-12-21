@@ -243,7 +243,7 @@ jobs:
 
       # Code scanning needs GitHub Advanced Security on a private repository; without it (or on a fork's pull request)
       # the upload fails and the job goes on: the job summary and the artifact have the same findings.
-      - uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+      - uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         if: ${{ !cancelled() && steps.scan.outcome != 'skipped' }}
         continue-on-error: true
         with:
@@ -291,7 +291,7 @@ jobs:
           cache-from: type=gha,scope=${{ matrix.image.tag }}
           cache-to: type=gha,mode=max,scope=${{ matrix.image.tag }}
 
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         if: github.event_name != 'pull_request' && steps.check.outputs.push == 'true'
         with:
           cosign-release: ${{ env.COSIGN_VERSION }}
