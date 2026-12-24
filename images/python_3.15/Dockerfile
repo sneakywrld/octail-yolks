@@ -15,7 +15,7 @@ RUN --mount=type=bind,source=common,target=/tmp/octail \
 
 # pip carries its own copies of urllib3 and msgpack, fixed only by newer pip releases, not by Python's: the image
 # carries a pinned pip. Raise it when Trivy reports one of pip's vendored packages and a newer pip has the fix.
-ARG PIP_VERSION=26.3
+ARG PIP_VERSION=26.3.1
 RUN pip install --no-cache-dir --root-user-action=ignore "pip==${PIP_VERSION}" \
  && test "$(python -c 'import pip; print(pip.__version__)')" = "${PIP_VERSION}"
 

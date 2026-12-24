@@ -7,9 +7,9 @@ LABEL org.opencontainers.image.source="https://github.com/sneakywrld/octail-yolk
       org.opencontainers.image.title="octail-yolks" \
       org.opencontainers.image.description="Octail runtime: Deno 2 on Debian 12"
 
-ARG DENO_VERSION=2.9.8
-ARG DENO_SHA256_AMD64=e890975bc2549807bbcc0b584ffafda72cc7c93349dd99c80483dd784f6c4609
-ARG DENO_SHA256_ARM64=d49596c20b9788cf8f5d8ddf644103d4bde56ed239753f0bdb92ba9361d51905
+ARG DENO_VERSION=2.9.9
+ARG DENO_SHA256_AMD64=96d071a7efe3104f3aab665ea4cfd7be8268a9b0e1ecdb4648b0108da91dd909
+ARG DENO_SHA256_ARM64=038787cef2029b4c8260abfea17bbfd7b7af2d62e023d4d629d0006848c36df1
 ARG TARGETARCH
 
 RUN --mount=type=bind,source=common,target=/tmp/octail \

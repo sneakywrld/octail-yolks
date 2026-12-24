@@ -178,6 +178,13 @@ several images (the Minecraft Java eggs offer Java 8 to 25) is listed under each
 Newest first. Dates are when the work landed in the Octail monorepo, where this repository's folder lives; "round" is
 the batch of parallel work it came in.
 
+### 2026-12-24: Bun 1.4.5, Deno 2.9.9, pip 26.3.1, a new egg on the Node.js images
+
+Patch releases at least a week old, each with the checksums its project publishes: `bun_1` installs Bun 1.4.5,
+`deno_2` Deno 2.9.9, and the four Python images pip 26.3.1. `nodejs_22`, `nodejs_24` and `installer_alpine` now
+list the Meowgafactory egg. Looked at and left for a decision: GE-Proton 11 (a new major; `proton` stays on
+GE-Proton10-34 until a Proton game has run on it), npm 12, Alpine 3.25, a `dotnet_11` image and retiring `nodejs_20`.
+
 ### 2026-10-26: Node.js 26, Python 3.15, build info
 
 - **New tags**: `nodejs_26` (`node:26-bookworm-slim`, LTS from late October 2026; the Node.js App egg keeps Node 24
