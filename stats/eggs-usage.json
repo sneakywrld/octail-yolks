@@ -311,7 +311,7 @@
     "meowgafactory": {
       "name": "Meowgafactory",
       "path": "standalone/meowgafactory.json",
-      "result": "untested"
+      "result": "pass"
     },
     "mindustry": {
       "name": "Mindustry",

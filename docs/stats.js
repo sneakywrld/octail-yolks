@@ -9,10 +9,10 @@ window.OCTAIL_YOLKS_STATS = {
   "multi_arch": 30,
   "eggs_total": 161,
   "eggs_tested": {
-    "pass": 145,
+    "pass": 146,
     "fail": 0,
     "blocked": 15,
-    "untested": 1
+    "untested": 0
   },
   "ci": false,
   "families": [
@@ -397,10 +397,10 @@ window.OCTAIL_YOLKS_STATS = {
         "uptime-kuma"
       ],
       "tested": {
-        "pass": 2,
+        "pass": 3,
         "fail": 0,
         "blocked": 0,
-        "untested": 1
+        "untested": 0
       },
       "ci": null
     },
@@ -420,10 +420,10 @@ window.OCTAIL_YOLKS_STATS = {
         "nodejs-app"
       ],
       "tested": {
-        "pass": 1,
+        "pass": 2,
         "fail": 0,
         "blocked": 0,
-        "untested": 1
+        "untested": 0
       },
       "ci": null
     },
@@ -1189,10 +1189,10 @@ window.OCTAIL_YOLKS_STATS = {
         "test-game"
       ],
       "tested": {
-        "pass": 20,
+        "pass": 21,
         "fail": 0,
         "blocked": 1,
-        "untested": 1
+        "untested": 0
       },
       "ci": null
     },
@@ -1615,7 +1615,7 @@ window.OCTAIL_YOLKS_STATS = {
     "meowgafactory": {
       "name": "Meowgafactory",
       "path": "standalone/meowgafactory.json",
-      "result": "untested"
+      "result": "pass"
     },
     "mindustry": {
       "name": "Mindustry",
