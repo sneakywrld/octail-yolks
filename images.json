@@ -198,7 +198,7 @@
       "smoke": "node -v | grep '^v22[.]'",
       "description": "Node.js 22 (Debian 12) with git and native-module build tools",
       "replaces": [],
-      "eggs": ["nodejs-app", "uptime-kuma"]
+      "eggs": ["meowgafactory", "nodejs-app", "uptime-kuma"]
     },
     {
       "tag": "nodejs_24",
@@ -208,7 +208,7 @@
       "smoke": "node -v | grep '^v24[.]'",
       "description": "Node.js 24 LTS (Debian 12) with git and native-module build tools",
       "replaces": [],
-      "eggs": ["nodejs-app"]
+      "eggs": ["meowgafactory", "nodejs-app"]
     },
     {
       "tag": "nodejs_26",
@@ -722,6 +722,7 @@
       "eggs": [
         "hytale",
         "luanti",
+        "meowgafactory",
         "minecraft-arclight",
         "minecraft-bungeecord",
         "minecraft-cuberite",

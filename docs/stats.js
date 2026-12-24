@@ -7,12 +7,12 @@ window.OCTAIL_YOLKS_STATS = {
   "runtime": 32,
   "installers": 7,
   "multi_arch": 30,
-  "eggs_total": 160,
+  "eggs_total": 161,
   "eggs_tested": {
     "pass": 145,
     "fail": 0,
     "blocked": 15,
-    "untested": 0
+    "untested": 1
   },
   "ci": false,
   "families": [
@@ -58,7 +58,7 @@ window.OCTAIL_YOLKS_STATS = {
         "debian",
         "alpine"
       ],
-      "eggs": 38
+      "eggs": 39
     },
     {
       "id": "steamcmd",
@@ -95,7 +95,7 @@ window.OCTAIL_YOLKS_STATS = {
         "installer_java_21",
         "installer_java_25"
       ],
-      "eggs": 160
+      "eggs": 161
     }
   ],
   "rows": [
@@ -392,6 +392,7 @@ window.OCTAIL_YOLKS_STATS = {
       "base": "node:22-bookworm-slim",
       "distro": "Debian 12",
       "eggs": [
+        "meowgafactory",
         "nodejs-app",
         "uptime-kuma"
       ],
@@ -399,7 +400,7 @@ window.OCTAIL_YOLKS_STATS = {
         "pass": 2,
         "fail": 0,
         "blocked": 0,
-        "untested": 0
+        "untested": 1
       },
       "ci": null
     },
@@ -415,13 +416,14 @@ window.OCTAIL_YOLKS_STATS = {
       "base": "node:24-bookworm-slim",
       "distro": "Debian 12",
       "eggs": [
+        "meowgafactory",
         "nodejs-app"
       ],
       "tested": {
         "pass": 1,
         "fail": 0,
         "blocked": 0,
-        "untested": 0
+        "untested": 1
       },
       "ci": null
     },
@@ -1165,6 +1167,7 @@ window.OCTAIL_YOLKS_STATS = {
       "eggs": [
         "hytale",
         "luanti",
+        "meowgafactory",
         "minecraft-arclight",
         "minecraft-bungeecord",
         "minecraft-cuberite",
@@ -1189,7 +1192,7 @@ window.OCTAIL_YOLKS_STATS = {
         "pass": 20,
         "fail": 0,
         "blocked": 1,
-        "untested": 0
+        "untested": 1
       },
       "ci": null
     },
@@ -1608,6 +1611,11 @@ window.OCTAIL_YOLKS_STATS = {
       "name": "MariaDB",
       "path": "apps/mariadb.json",
       "result": "pass"
+    },
+    "meowgafactory": {
+      "name": "Meowgafactory",
+      "path": "standalone/meowgafactory.json",
+      "result": "untested"
     },
     "mindustry": {
       "name": "Mindustry",

@@ -308,6 +308,11 @@
       "path": "apps/mariadb.json",
       "result": "pass"
     },
+    "meowgafactory": {
+      "name": "Meowgafactory",
+      "path": "standalone/meowgafactory.json",
+      "result": "untested"
+    },
     "mindustry": {
       "name": "Mindustry",
       "path": "standalone/mindustry.json",
@@ -897,6 +902,7 @@
       "installer": [
         "hytale",
         "luanti",
+        "meowgafactory",
         "minecraft-arclight",
         "minecraft-bungeecord",
         "minecraft-cuberite",
@@ -1200,6 +1206,7 @@
     },
     "nodejs_22": {
       "runtime": [
+        "meowgafactory",
         "nodejs-app",
         "uptime-kuma"
       ],
@@ -1207,6 +1214,7 @@
     },
     "nodejs_24": {
       "runtime": [
+        "meowgafactory",
         "nodejs-app"
       ],
       "installer": []
