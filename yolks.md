@@ -178,6 +178,15 @@ several images (the Minecraft Java eggs offer Java 8 to 25) is listed under each
 Newest first. Dates are when the work landed in the Octail monorepo, where this repository's folder lives; "round" is
 the batch of parallel work it came in.
 
+### 2026-12-25: code scanning read, npm's bundled tar left
+
+No image changed. The build of 2026-12-24 closed the undici and msgpack alerts (npm 11.21.3, pip 26.3.1). What is
+open: 22 HIGH findings for tar 7.5.22, the copy npm bundles, reported once (`nodejs_26`) and present in all four Node
+images. The fixes are in tar 7.5.24 (one of them) and tar 8.0.0 to 8.0.2 (the rest); no npm release carries either:
+npm 11.21.3 and 12.2.3 (both of 2026-11-18, the newest) still bundle tar 7.5.22. tar 8 is a rewrite that needs
+Node 22, so it is not swapped into npm by hand. `NPM_VERSION` goes up with the first npm release that bundles
+tar 8.0.2 or newer, once it is a week old.
+
 ### 2026-12-24: Bun 1.4.5, Deno 2.9.9, pip 26.3.1, a new egg on the Node.js images
 
 Patch releases at least a week old, each with the checksums its project publishes: `bun_1` installs Bun 1.4.5,
